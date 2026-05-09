@@ -1,0 +1,38 @@
+/*****************************************************************************************************************************/
+//This is MotoUserConfig File From Thor3.0 Tools
+//File Name:芯微-5对极-1080RPM.mCfg
+Target Board:PTM120
+Sampling method:1
+VBus Input:24.000000
+Sample resistors:0.200000
+Current Opa Gain:1.000000
+MCU ADC module Vref:2.000000
+Brd Vbus Up Resistor:560.000000
+Brd Vbus Dn Resistor:36.000000
+Foc Calculate Interval:117.000000
+PWM Freq:17000.000000
+Dead Time:1.000000
+ADC Trig Position:48.000000
+Current Bandwidth:750
+PLL Bandwidth:800
+Power Information: 1. 6~28V 直流输入
+ 2. 最大功率小于50瓦
+ 3. MOS管型号： NCE4614
+
+
+Vbus MaxLimit:32.000000
+Vbus MinLimit:16.000000
+Ibus MaxLimit:2.000000
+R_UV:2.225200
+R_VW:2.473100
+R_WU:2.388200
+H_UV:2.025000
+H_VW:2.017000
+H_WU:2.017000
+BEMF_VPP:4.080000
+BEMF_FREQ:26.040000
+Moto PolPairNum:5.000000
+Moto Start Rpm:300.000000
+Moto Max Rpm:1500.000000
+Moto Min Start Freq:1500.000000
+Moto Max Running Freq:7500.000000

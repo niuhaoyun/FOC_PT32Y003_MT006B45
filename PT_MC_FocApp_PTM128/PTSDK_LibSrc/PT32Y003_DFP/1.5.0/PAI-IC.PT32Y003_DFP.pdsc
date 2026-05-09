@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<package schemaVersion="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance" xs:noNamespaceSchemaLocation="PACK.xsd">
+  <vendor>PAI-IC</vendor>
+  <name>PT32Y003_DFP</name>
+  <description>PT32Y003 ARM Cortex-M0 Device Family Pack</description>
+  <url>https://pai-ic.com/</url>
+  <supportContact>https://www.pai-ic.com/lxwm</supportContact>
+  
+  <releases>
+	<release version="1.5.0" date="2023-09-01">
+	1.5.0
+	</release>	
+  </releases>
+
+  <keywords>
+    <!-- keywords for indexing -->
+	<keyword>166</keyword>
+    <keyword>Xiamen PengPai Microelectronics</keyword>
+	<keyword>PT32Y003</keyword>
+	<keyword>Device Family Package PengpaiMicroelectronics</keyword>
+  </keywords>
+
+  <!-- apis section (optional - for Application Programming Interface descriptions) -->
+  <!-- 
+  <apis>
+  </apis>
+  -->
+
+
+<!--<boards>
+</boards>   -->
+  
+  
+<devices>
+    <family  Dfamily="PT32Y003xx" Dvendor="PengpaiMicroelectronics:166">
+	<file          category="doc"       name="readme.txt"       />
+	<file          category="include"   name="stdperiph_lib/"     />
+	<processor Dcore="Cortex-M0" DcoreVersion="r0p0" Dfpu="0" Dmpu="0" Dendian="Little-endian"/>
+	<!-- ************************  Subfamily 'PT32Y003xx'  **************************** -->
+      <subFamily DsubFamily="PT32Y003xx">
+        <processor  Dclock="48000000"/>
+		<description>
+        Operating conditions
+ - Voltage range: 1.8 V to 5.5 V
+core
+ - ARM 32-bit Cortex-M0 CPU (50 MHz max)
+Memories
+ - 16Kbytes of Flash memory
+ - 2Kbytes of SRAM
+CRC calculation unit
+Clock management
+ - 4 to 25 MHz crystal osc.
+ - Internal 48 MHz RC 
+ - frequency doule clock
+ - Internal 32 kHz RC osc.
+96-bit unique ID
+Multi wakeup source from Sleep/Deepsleep
+ - GPIO
+ - Low power timer
+Reset and supply management
+ - WDT reset
+ - Clock Fail reset
+ - ex_reset (RSTN)
+Low power Sleep and Deepsleep modes
+ONE 12bit, 1Msps ADC (up to 12 channels）
+		</description>
+		<!-- *************************  Device 'PT32Y003F4x6'  ***************************** -->
+		<device Dname="PT32Y003F4x6">
+        <debug         svd="SVD/PT32Y003x.svd"/>
+	    <algorithm     name="Flash/PT32Y003x.FLM"         start="0x00000000"    size="0x8000"   startup="0"            default="1"/>
+        <memory        name="IROM"    access="rx"        start="0x00000000"    size="0x8000"   startup="1" default="1"/>
+		<memory        name="IRAM"    access="rw"        start="0x20000000"    size="0x0800"   startup="0" default="1"/>
+        </device>
+	</subFamily>
+   </family>
+</devices>
+
+</package>
